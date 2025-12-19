@@ -1,0 +1,19 @@
+body {
+    background-color: #f8f9fa;
+}
+
+/* Custom Card Styling */
+.credit-card {
+    background: linear-gradient(135deg, #1f4068, #162447); /* Dark blue/purple gradient */
+    color: white;
+    padding: 25px;
+    border-radius: 15px;
+    margin-bottom: 20px;
+    box-shadow: 0 10px 20px rgba(0, 0, 0, 0.2);
+}
+
+.card-label {
+    font-size: 0.8em;
+    opacity: 0.7;
+    margin-bottom: 0;
+}
